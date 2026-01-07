@@ -1,2 +1,30 @@
-# SchoolManagement
-School Management Mobile Application built using React Native
+# 📚 SchoolManagement
+
+A modern **School Management Mobile Application** built using **React Native**, designed to simplify and digitalize daily school operations with a smooth and user-friendly mobile experience.
+
+---
+
+## 🚀 Features
+
+- 👨‍🎓 Student Management  
+- 👩‍🏫 Teacher & Staff Management  
+- 🏫 Class & Section Handling  
+- 📝 Attendance Management  
+- 📊 Fees & Records Tracking  
+- 🔐 Secure Authentication  
+- 📱 Smooth & Responsive UI  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React Native  
+- **State Management:** Redux  
+- **Backend:** REST APIs  
+- **Database:** MySQL / MongoDB  
+- **Tools:** Android Studio, VS Code  
+
+---
+
+## 📂 Project Structure
+
