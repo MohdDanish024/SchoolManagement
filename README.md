@@ -28,3 +28,14 @@ A modern **School Management Mobile Application** built using **React Native**, 
 
 ## 📂 Project Structure
 
+SchoolManagement/
+│
+├── app/ # React Native Mobile Application
+│├── components/ # Reusable UI Components
+│├── screens/ # App Screens
+│├── services/ # API Services
+│├── redux/ # State Management
+│└── assets/ # Images & Icons
+│
+└── README.md
+
